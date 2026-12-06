@@ -12,7 +12,7 @@ if (!encKey) {
 }
 
 const COLLECTION = "users";
-const COOKIE_NAME = "skunkblox_token";
+const COOKIE_NAME = "skunkian_token";
 const TOKEN_SECRET = crypto
     .createHash("sha256")
     .update(encKey)
@@ -225,7 +225,7 @@ function createToken(uid, duration) {
         uid,
         iat: issuedAt,
         exp: issuedAt + duration,
-        type: "skunkblox",
+        type: "skunkian",
         nonce: crypto.randomBytes(16).toString("hex")
     };
 
@@ -473,7 +473,7 @@ async function connect(event, body, query) {
 
         return response(201, {
             success: true,
-            message: "SkunkBlox account created.",
+            message: "Skunkian account created.",
             uid,
             made_at: timestamp
         });
@@ -988,7 +988,7 @@ exports.handler = async (event) => {
             path
         });
     } catch (error) {
-        console.error("[SkunkBlox Auth]", error);
+        console.error("[Skunkian Auth]", error);
 
         if (error.message === "ACCOUNT_EXISTS") {
             return response(409, {
