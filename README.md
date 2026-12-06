@@ -1,2 +1,2 @@
-# skunkblox-api
-SkunkBlox API
+# skunkian-api
+Skunkian API
