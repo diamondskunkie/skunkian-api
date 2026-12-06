@@ -7,6 +7,12 @@ to = "https://github.com/diamondskunkie/skunkblox-api"
 status = 301
 force = false
 
+
+[[redirects]]
+  from = "/getserver/*"
+  to = "/.netlify/functions/getservers/:splat"
+  status = 200
+
 [[redirects]]
 from = "/catalog"
 to = "/.netlify/functions/catalog-api"
