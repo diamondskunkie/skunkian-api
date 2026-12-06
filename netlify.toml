@@ -26,6 +26,18 @@ status = 200
 force = true
 
 [[redirects]]
+from = "/auth/*"
+to = "/.netlify/functions/auth/:splat"
+status = 200
+force = true
+
+[[redirects]]
+from = "/tp/*"
+to = "/.netlify/functions/tp/:splat"
+status = 200
+force = true
+
+[[redirects]]
 from = "/catalog/*"
 to = "/.netlify/functions/catalog-api/:splat"
 status = 200
