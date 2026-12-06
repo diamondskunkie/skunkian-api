@@ -8,7 +8,7 @@ if (!admin.apps.length) {
     admin.initializeApp({
         credential: admin.credential.cert(serviceAccount),
         databaseURL:
-            "https://skunkplatform-db-default-rtdb.firebaseio.com"
+            "https://skunkplatform-blox-default-rtdb.firebaseio.com"
     });
 }
 
